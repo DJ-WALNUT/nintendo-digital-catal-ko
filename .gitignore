@@ -1,0 +1,22 @@
+# 원본 PDF (catalog-library/public/pdfs/ 에 같은 파일이 들어 있음)
+/[0-9][0-9]_*.pdf
+# 페이지 이미지 원본 (이미 PDF로 합쳐짐)
+/_pages/
+
+# 의존성 · 빌드 결과
+node_modules/
+dist/
+
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 기타
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
