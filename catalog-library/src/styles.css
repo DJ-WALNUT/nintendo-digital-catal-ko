@@ -188,10 +188,11 @@ a { color: inherit; }
 .badge-s1 { background: var(--s1); }
 .badge-s2 { background: var(--s2); }
 .book-progress { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 2; background: rgb(255 255 255 / 0.7); }
-.book-info { padding: 12px 2px 6px; }
-.book-info h3 { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.35; }
+.book-info { padding: 12px 2px 6px; word-break: keep-all; overflow-wrap: break-word; }
+.book-info h3 { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.35; text-wrap: balance; }
 .book:hover .book-info h3 { color: var(--accent); }
 .book-info p { margin: 3px 0 0; font-size: 12px; color: var(--ink-3); }
+.meta-part { white-space: nowrap; }
 
 .empty { text-align: center; color: var(--ink-2); padding: 60px 0; }
 

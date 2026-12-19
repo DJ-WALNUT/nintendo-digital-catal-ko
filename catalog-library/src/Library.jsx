@@ -10,7 +10,15 @@ function metaLine(c) {
   if (c.year) parts.push(`${c.year}${c.season ? ' ' + SEASON_LABEL[c.season] : ''}`);
   parts.push(TYPES[c.type]);
   if (c.pages) parts.push(`${c.pages}쪽`);
-  return parts.join(' · ');
+  // 항목 단위로 묶어 '2024 겨울 · Nintendo / Magazine'처럼 중간에서 끊기지 않게 함
+  return parts.map((t, i) => (
+    <span key={i}>
+      <span className="meta-part">
+        {t}
+        {i < parts.length - 1 && ' ·'}
+      </span>{' '}
+    </span>
+  ));
 }
 
 function Book({ c, progress }) {
